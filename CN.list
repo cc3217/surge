@@ -22,7 +22,6 @@ DOMAIN-SUFFIX,adobesc.com
 DOMAIN-SUFFIX,air-matters.com
 DOMAIN-SUFFIX,air-matters.io
 DOMAIN-SUFFIX,aixifan.com
-DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,alibabacloud.com
 DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,alipay.com
@@ -33,7 +32,6 @@ DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,apache.org
 DOMAIN-SUFFIX,api.crisp.chat
 DOMAIN-SUFFIX,appshike.com
-DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,autonavi.com
 DOMAIN-SUFFIX,aweme.snssdk.com
 DOMAIN-SUFFIX,bababian.com
@@ -285,7 +283,6 @@ IP-CIDR,65.199.22.0/23,no-resolve
 
 DOMAIN-KEYWORD,douyin
 DOMAIN-SUFFIX,xiaohongshu.com
-DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,122.gov.cn
 DOMAIN-SUFFIX,oray.com
 DOMAIN-SUFFIX,meituan.com
